@@ -14,7 +14,7 @@ import ElementPlus from 'unplugin-element-plus/vite'
 //  - 函数形式的配置也无法被 Vite 的 mergeConfig 合并，vitest.config.ts 会直接启动失败。
 // 非 async 的回调既保留了按 mode 计算 base 的能力，又能通过类型检查。
 export default defineConfig(({ mode }) => ({
-	base: mode === 'github-page' ? '/idcard-generator-tauri/' : '',
+	base: mode === 'github-page' ? '/chara-card-tauri/' : '',
 	plugins: [
 		vue(),
 		vueJsx(),

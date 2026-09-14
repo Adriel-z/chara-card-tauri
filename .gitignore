@@ -43,3 +43,6 @@ components.d.ts
 
 # 本地构建产物
 dist-page/
+
+# 防止误提交临时凭据文件
+*ghcred*

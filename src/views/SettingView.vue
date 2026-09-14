@@ -38,7 +38,13 @@ import { relaunch } from '@tauri-apps/plugin-process'
 import { ElMessage } from 'element-plus'
 import { applyResident, readAutostartEnabled, readSetting, saveSetting } from '@/service/setting/SettingService'
 
-const appVersion = await getVersion()
+let appVersion = 'web'
+try {
+	appVersion = await getVersion()
+} catch (error) {
+	// 网页版 demo 里没有 Tauri 运行时，这里失败是正常的
+	console.log('获取版本失败（非 Tauri 环境可忽略）', error)
+}
 // 发布序列（Q1、Q2…）写在预发布段里：1.0.0-Q1，界面上只显示 Q1
 const releaseLabel = appVersion.includes('-') ? appVersion.split('-').pop() : appVersion
 

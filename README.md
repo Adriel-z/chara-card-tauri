@@ -117,7 +117,6 @@ Made with :heart: by <a href="https://github.com/ddki" target="_blank">ddki</a>
 
 <a href="#top">Back to top</a>
 
-
 ## 版本与发布
 
 - 版本号形如 **1.0.0-Q1**（`Q1` 是发布批次，界面「设置 → 版本」只显示 `Q1`）。
@@ -132,10 +131,10 @@ pnpm tauri build        # 前端 type-check + vite build → Rust release → NS
 
 - Q1 产物：
 
-| 产物 | 大小 | 说明 |
-|---|---|---|
-| `chara-card_1.0.0-Q1_x64-setup.exe` | 3.4 MB | NSIS 安装包 |
-| `chara-card-Q1-win64-tauri.exe` | 7.7 MB | 免安装单文件（target/release） |
+| 产物                                | 大小   | 说明                           |
+| ----------------------------------- | ------ | ------------------------------ |
+| `chara-card_1.0.0-Q1_x64-setup.exe` | 3.4 MB | NSIS 安装包                    |
+| `chara-card-Q1-win64-tauri.exe`     | 7.7 MB | 免安装单文件（target/release） |
 
 ## 更新签名密钥（重要）
 
@@ -162,3 +161,10 @@ pnpm tauri build
 
 - 上游项目：https://github.com/Adriel-z/chara-card-tauri
 - 配套的 Python 版：https://github.com/Adriel-z/chara-card
+
+## 在线试用与下载
+
+- **网页版 demo（免安装）**：https://adriel-z.github.io/chara-card-tauri/
+  > 网页版可以正常生成并预览两张卡片；托盘、开机自启、后台常驻、自动更新只在桌面版提供。
+- **下载桌面版**：https://github.com/Adriel-z/chara-card-tauri/releases
+- **Gitee 镜像**：https://gitee.com/takiet/chara-card-tauri

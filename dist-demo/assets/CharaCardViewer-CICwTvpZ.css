@@ -1,0 +1,16 @@
+.left-form[data-v-1075aad5] {
+	float: left;
+	width: 320px;
+	height: 100%;
+	padding: 20px;
+	box-shadow: var(--el-box-shadow-light);
+}
+.content[data-v-1075aad5] {
+	margin-left: 380px;
+	padding: 20px;
+	box-shadow: var(--el-box-shadow-light);
+}
+.el-button[data-v-1075aad5] {
+	width: 95px;
+	margin-bottom: 10px;
+}
