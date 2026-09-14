@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+.DS_Store
+dist
+dist-ssr
+coverage
+*.local
+
+/cypress/videos/
+/cypress/screenshots/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+test-results/
+playwright-report/
+
+auto-imports.d.ts
+components.d.ts
+
+# Tauri 更新签名私钥：绝对不要提交到仓库。
+# 私钥泄露后，任何人都能签出被所有已安装用户信任的伪造更新包（可执行任意代码）。
+# 私钥应只存在于 CI 的 TAURI_SIGNING_PRIVATE_KEY secret 与本地安全目录中。
+.tauri/*.key
+.tauri/*.key.pub
+
+~
+
+# 本地构建产物
+dist-page/

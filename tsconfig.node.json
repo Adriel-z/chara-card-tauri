@@ -1,0 +1,18 @@
+{
+	"include": ["vite.config.*", "vitest.config.*", "cypress.config.*", "playwright.config.*", "src/**/*.d.ts"],
+	"compilerOptions": {
+		"module": "ESNext",
+		"moduleResolution": "bundler",
+		"target": "ESNext",
+		"lib": ["ESNext"],
+		"esModuleInterop": true,
+		"allowSyntheticDefaultImports": true,
+		"resolveJsonModule": true,
+		// 与 tsconfig.app.json 保持一致：第三方 .d.ts 与当前 rollup/vite 类型版本不兼容，
+		// 不跳过库检查会产生一堆与项目代码无关的报错，把真正的错误淹没掉。
+		"skipLibCheck": true,
+		"strict": true,
+		"composite": true,
+		"types": ["node"]
+	}
+}

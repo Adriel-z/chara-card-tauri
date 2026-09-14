@@ -1,0 +1,12 @@
+{
+	"recommendations": [
+		"vue.vscode-typescript-vue-plugin",
+		"esbenp.prettier-vscode",
+		"vue.volar",
+		"editorconfig.editorconfig",
+		"rust-lang.rust-analyzer",
+		"tamasfe.even-better-toml",
+		"bradlc.vscode-tailwindcss",
+		"dbaeumer.vscode-eslint"
+	]
+}

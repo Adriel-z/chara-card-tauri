@@ -1,0 +1,55 @@
+[package]
+name = "idcard-generator"
+version = "1.0.0-Q1"
+description = "中国居民身份证生成器"
+authors = [ "ddki" ]
+license = ""
+repository = "https://github.com/ddki/idcard-generator-tauri"
+default-run = "idcard-generator"
+edition = "2021"
+rust-version = "1.73"
+
+[build-dependencies.tauri-build]
+version = "2.0.1"
+features = [ ]
+
+[dependencies]
+serde_json = "1.0"
+tauri-plugin-shell = "2.0.1"
+tauri-plugin-dialog = "2.0.1"
+tauri-plugin-updater = "2.0.2"
+tauri-plugin-autostart = "2.0.1"
+# 必须 >= 2.2.2：2.0.1/2.1.0 在 Windows 上的窗口过程里直接解引用
+# GetWindowLongPtrW 取到的空指针（CreateWindowExW 期间 WM_CREATE 早于用户数据写入），
+# 在当前 Rust 工具链下会 panic "null pointer dereference occurred" 并 abort，
+# 表现为程序一启动就退出（0xC0000409）。官方在 2.2.2 修复。
+# 2.2.x 仍允许 tauri ^2（2.3.0 起要求 tauri ^2.6），所以精确锁到 2.2.4，
+# 避免 cargo 解析到需要更高 tauri 核心的 2.4.x。
+tauri-plugin-single-instance = "=2.2.4"
+tauri-plugin-store = "2.0.1"
+tauri-plugin-notification = "2.0.1"
+# 更新安装完成后前端会调用 relaunch()（plugin:process|restart），
+# 之前缺少这个依赖，capabilities 也没有对应权限，更新后无法自动重启。
+# 用 `=` 精确锁版本：其余插件都是 2.0.x，写 "2.0.1" 会让 cargo 解析到最新的 2.x，
+# 可能与 tauri 2.0.2 不兼容。
+tauri-plugin-process = "=2.0.1"
+log = "0.4.22"
+
+  [dependencies.serde]
+  version = "1.0"
+  features = [ "derive" ]
+
+  [dependencies.tauri]
+  version = "2.0.2"
+  features = [ "devtools", "tray-icon", "config-json5" ]
+
+[features]
+default = [ "custom-protocol" ]
+custom-protocol = [ "tauri/custom-protocol" ]
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
