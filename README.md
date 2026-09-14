@@ -3,7 +3,7 @@
 
 &#xa0;
 
-<a href="https://github.com/Adriel-z/chara-card-tauri">Online</a>
+<a href="https://adriel-z.github.io/chara-card-tauri/">网页版 demo</a>
 
 </div>
 
@@ -48,7 +48,7 @@
 <!-- Status -->
 
 <!-- <h4 align="center">
-	🚧  Idcard Generator 🚀 Under construction...  🚧
+	🚧  Chara Card 🚀 Under construction...  🚧
 </h4>
 
 <hr> -->
@@ -60,25 +60,27 @@
   <a href="#white_check_mark-requirements">Requirements</a> &#xa0; | &#xa0;
   <a href="#checkered_flag-starting">Starting</a> &#xa0; | &#xa0;
   <a href="#memo-license">License</a> &#xa0; | &#xa0;
-  <a href="https://github.com/ddki" target="_blank">Author</a>
+  <a href="https://github.com/ddki" target="_blank">上游作者</a>
 </p>
 
 <br>
 
 ## :dart: About
 
-中国居民身份证生成工具。
+二次元「角色设定卡」与「异世界来客证」生成器（Tauri 2 + Vue 3 桌面应用）。
 
 项目基于 tauri 开发。 Windows 运行依赖于 MicrosoftEdgeWebView2Runtime，Windows10 2004 版本以后系统内置 WebView2Runtime，之前版本系统需要安装它， 官方下载地址：https://developer.microsoft.com/zh-cn/microsoft-edge/webview2/#download-section
 
 ## ⚠️ 免责声明
 
-_本项目仅支持用于学习测试，请在使用软件的过程中，遵守当地法律，禁止任何违法行为。_
+_本工具生成的一切卡片均为虚构设定，仅用于同人创作、跑团与角色扮演。_
 
 ## :sparkles: Features
 
-:heavy_check_mark: 生成假的身份证信息;\
-:heavy_check_mark: 生成假的身份证照片;
+:heavy_check_mark: 生成角色设定卡与异世界来客证（正面 / 背面、彩色 / 黑白）;\
+:heavy_check_mark: 自动抠图与抠取人脸（纯色背景一键去背）;\
+:heavy_check_mark: 虚构世界观数据：大陆 / 都市 / 街区 / 势力 / 异世界;\
+:heavy_check_mark: 桌面特性：托盘常驻、开机自启、后台常驻开关、自动更新;
 
 ## :rocket: Technologies
 
@@ -97,7 +99,7 @@ Before starting :checkered_flag:, you need to have [Git](https://git-scm.com), [
 $ git clone https://github.com/Adriel-z/chara-card-tauri
 
 # Access
-$ cd idcard-generator-tauri
+$ cd chara-card-tauri
 
 # Install dependencies
 $ pnpm install
@@ -154,12 +156,12 @@ pnpm tauri build
 
 ## 来源与致谢
 
-本项目由 `Adriel-z/chara-card-tauri`（GPL-3.0）改造而来：去掉现实证件相关设定，改为生成二次元**角色设定卡**与**异世界来客证**，
+本项目由 `ddki/idcard-generator-tauri`（GPL-3.0）改造而来：全部设定改为虚构世界观，生成二次元**角色设定卡**与**异世界来客证**，
 并替换全部文案、数据与卡面素材；另修复了启动崩溃、设置存储不可用、更新无法完成等问题，并轮换了更新签名密钥。
 
 依据 GPL-3.0，本项目继续以 **GPL-3.0** 发布，原始版权与许可声明见 `LICENSE`。
 
-- 上游项目：https://github.com/Adriel-z/chara-card-tauri
+- 上游项目：https://github.com/ddki/idcard-generator-tauri
 - 配套的 Python 版：https://github.com/Adriel-z/chara-card
 
 ## 在线试用与下载

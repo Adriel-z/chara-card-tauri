@@ -35,7 +35,8 @@
 			"wix": {
 				"language": ["zh-CN"]
 			}
-		}
+		},
+		"createUpdaterArtifacts": true
 	},
 	"app": {
 		"security": {
